@@ -76,9 +76,7 @@ This project analyzes sales, product, and customer data to identify revenue tren
 
 Example:
 
-```markdown
-![Dashboard](dashboard_screenshot.png)
-```
+
 
 ---
 
